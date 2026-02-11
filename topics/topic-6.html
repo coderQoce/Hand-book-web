@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Topic 6 - AxisRobotics Handbook</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+  </head>
+  <body class="topic-page">
+    <header class="topbar">
+      <div class="container-fluid px-4 d-flex align-items-center justify-content-between">
+        <a class="topic-topbar-link" href="../index.html">&larr; Back to Handbook</a>
+        <div class="handbook-name">AxisRobotics Handbook</div>
+      </div>
+    </header>
+
+    <main class="page">
+      <div class="page__bg" aria-hidden="true"></div>
+      <div class="page__overlay" aria-hidden="true"></div>
+
+      <div class="container page__content">
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-10 col-xl-8">
+            <div class="section-divider my-3"></div>
+            <h1 class="page__title">Hardware &amp; Integration</h1>
+            <p class="page__subtitle">Robotic platforms and physical components.</p>
+
+            <div class="topic-card topic-card--content mt-4" style="margin-bottom: 0;">
+              <div class="topic-card__title">Overview</div>
+              <div class="topic-content">
+                <div class="topic-section">
+                  <p class="topic-text">Hardware &amp; integration is how AxisRobotics connects the robot&rsquo;s body (motors, sensors, parts) to the robot&rsquo;s brain (AI model) so it can move and react in the real world.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">1. What Hardware Means in AxisRobotics</div>
+                  <p class="topic-text">Hardware is the physical robot you can touch. This includes:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Robot arms</li>
+                      <li>Wheels or legs</li>
+                      <li>Motors</li>
+                      <li>Cameras</li>
+                      <li>Sensors</li>
+                      <li>Controllers</li>
+                      <li>Power systems</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Hardware is the robot&rsquo;s body.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">2. Types of Robots AxisRobotics Can Work With</div>
+                  <p class="topic-text">AxisRobotics is built to support many robot types, not just one. Common robot platforms include:</p>
+
+                  <div class="topic-section">
+                    <div class="topic-section__title">Robotic Arms</div>
+                    <p class="topic-text">Used for picking and placing objects. This includes:</p>
+                    <div class="arrow-box">
+                      <ul class="arrow-list">
+                        <li>Factory-style arms</li>
+                        <li>Educational arms</li>
+                        <li>Research arms</li>
+                      </ul>
+                    </div>
+                    <p class="topic-text">Examples of tasks:</p>
+                    <div class="arrow-box">
+                      <ul class="arrow-list">
+                        <li>Grab a block</li>
+                        <li>Move an object</li>
+                        <li>Stack items</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="topic-section">
+                    <div class="topic-section__title">Mobile Robots</div>
+                    <p class="topic-text">This includes:</p>
+                    <div class="arrow-box">
+                      <ul class="arrow-list">
+                        <li>Robots with wheels</li>
+                        <li>Robots that move around spaces</li>
+                        <li>Delivery or inspection robots</li>
+                      </ul>
+                    </div>
+                    <p class="topic-text">Tasks:</p>
+                    <div class="arrow-box">
+                      <ul class="arrow-list">
+                        <li>Navigate rooms</li>
+                        <li>Avoid obstacles</li>
+                        <li>Move from point A to B</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="topic-section">
+                    <div class="topic-section__title">Humanoid or Legged Robots</div>
+                    <p class="topic-text">This includes:</p>
+                    <div class="arrow-box">
+                      <ul class="arrow-list">
+                        <li>Robots with legs</li>
+                        <li>Balance and walking tasks</li>
+                        <li>More complex movement</li>
+                      </ul>
+                    </div>
+                    <p class="topic-text">Tasks:</p>
+                    <div class="arrow-box">
+                      <ul class="arrow-list">
+                        <li>Standing</li>
+                        <li>Walking</li>
+                        <li>Adjusting balance</li>
+                      </ul>
+                    </div>
+                    <p class="topic-text">AxisRobotics focuses on general intelligence, so the same learning system can work across many robot bodies.</p>
+                  </div>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">3. Sensors: How Robots See and Feel</div>
+                  <p class="topic-text">Sensors are the robot&rsquo;s senses. They tell the robot what is happening around it. Common sensors used:</p>
+
+                  <div class="topic-section">
+                    <div class="topic-section__title">Cameras</div>
+                    <div class="arrow-box">
+                      <ul class="arrow-list">
+                        <li>Let robots see objects</li>
+                        <li>Detect shapes, colors, and positions</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="topic-section">
+                    <div class="topic-section__title">Distance Sensors (Lidar / Depth)</div>
+                    <div class="arrow-box">
+                      <ul class="arrow-list">
+                        <li>Measure how far objects are</li>
+                        <li>Help avoid collisions</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="topic-section">
+                    <div class="topic-section__title">Position Sensors</div>
+                    <div class="arrow-box">
+                      <ul class="arrow-list">
+                        <li>Tell robots where their joints are</li>
+                        <li>Track angles and movement</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="topic-section">
+                    <div class="topic-section__title">Force &amp; Touch Sensors</div>
+                    <div class="arrow-box">
+                      <ul class="arrow-list">
+                        <li>Detect pressure</li>
+                        <li>Help robots grip objects gently</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <p class="topic-text">Sensors answer the question: What is happening right now?</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">4. Actuators: How Robots Move</div>
+                  <p class="topic-text">Actuators are the robot&rsquo;s muscles. They turn decisions into motion. Common actuators:</p>
+
+                  <div class="topic-section">
+                    <div class="topic-section__title">Motors</div>
+                    <div class="arrow-box">
+                      <ul class="arrow-list">
+                        <li>Rotate joints</li>
+                        <li>Move arms or wheels</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="topic-section">
+                    <div class="topic-section__title">Servos</div>
+                    <div class="arrow-box">
+                      <ul class="arrow-list">
+                        <li>Precise movement control</li>
+                        <li>Used in joints and grippers</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="topic-section">
+                    <div class="topic-section__title">Grippers</div>
+                    <div class="arrow-box">
+                      <ul class="arrow-list">
+                        <li>Robot hands</li>
+                        <li>Open and close to grab objects</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <p class="topic-text">Actuators answer the question: How do I move?</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">5. Controllers: The Middle Brain</div>
+                  <p class="topic-text">Controllers sit between the AI brain and the hardware. They:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Receive commands from the AI model</li>
+                      <li>Translate them into motor signals</li>
+                      <li>Ensure movements are safe and smooth</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Think of controllers as translators between thinking and moving.</p>
+                  <p class="topic-text">Without controllers, motors would move wildly and robots could damage themselves.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">6. Integration: Connecting Everything Together</div>
+                  <p class="topic-text">Integration is making all parts work as one system. Integration steps (simple flow):</p>
+                  <p class="topic-text">Sensors &rarr; AI Model &rarr; Controller &rarr; Actuators</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Sensors collect information</li>
+                      <li>AI model decides what to do</li>
+                      <li>Controller converts decisions to signals</li>
+                      <li>Motors move the robot</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">This loop runs many times every second.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">7. How AxisRobotics Makes Integration Easier</div>
+                  <p class="topic-text">AxisRobotics is designed to be hardware friendly. It supports:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Simulation-first testing</li>
+                      <li>Hardware abstraction (same brain, different bodies)</li>
+                      <li>Modular robot parts</li>
+                      <li>Standard robotics software tools</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">This means:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>You can swap robot arms</li>
+                      <li>Use different sensors</li>
+                      <li>Upgrade motors</li>
+                      <li>Keep the same AI brain</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Intelligence is not locked to one robot.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">8. Safety During Hardware Integration</div>
+                  <p class="topic-text">AxisRobotics emphasizes safety before real movement:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Models are tested in simulation</li>
+                      <li>Movement limits are set</li>
+                      <li>Force and speed are controlled</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">If something goes wrong:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Robot stops</li>
+                      <li>Data is recorded</li>
+                      <li>Model is improved</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Safety first, always.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">9. Real World Example</div>
+                  <p class="topic-text">Imagine a robot arm picking up a cup:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Camera sees the cup (sensor)</li>
+                      <li>AI decides how to reach it (model)</li>
+                      <li>Controller plans movement</li>
+                      <li>Motors move the arm (actuators)</li>
+                      <li>Gripper closes gently</li>
+                      <li>Sensors confirm success</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">All of this happens in milliseconds.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">Simple Analogy (Easy to Remember)</div>
+                  <p class="topic-text">Think of a human compared to a robot:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Eyes = Cameras</li>
+                      <li>Skin = Touch sensors</li>
+                      <li>Muscles = Motors</li>
+                      <li>Brain = AI model</li>
+                      <li>Nerves = Controllers</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">AxisRobotics connects all these parts so robots can act like intelligent beings, not just machines.</p>
+                </div>
+
+                <div class="topic-section">
+                  <img class="topic-image" src="../assets/images/t6.jpg" alt="Hardware and Integration" />
+                </div>
+              </div>
+            </div>
+
+            <div class="topic-nav">
+              <a href="topic-5.html">&larr; Simulation &amp; Training Pipeline</a>
+              <a href="topic-7.html">The Data Engine Powering Physical AI &rarr;</a>
+            </div>
+            <div class="section-divider mt-3"></div>
+          </div>
+        </div>
+
+        <footer class="footer mt-5">
+          <div class="footer__note">AxisRobotics Handbook</div>
+        </footer>
+      </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

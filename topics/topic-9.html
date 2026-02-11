@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tools &amp; SDKs - AxisRobotics Handbook</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+  </head>
+  <body class="topic-page">
+    <header class="topbar">
+      <div class="container-fluid px-4 d-flex align-items-center justify-content-between">
+        <a class="topic-topbar-link" href="../index.html">&larr; Back to Handbook</a>
+        <div class="handbook-name">AxisRobotics Handbook</div>
+      </div>
+    </header>
+
+    <main class="page">
+      <div class="page__bg" aria-hidden="true"></div>
+      <div class="page__overlay" aria-hidden="true"></div>
+
+      <div class="container page__content">
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-10 col-xl-8">
+            <div class="section-divider my-3"></div>
+            <h1 class="page__title">Tools &amp; SDKs</h1>
+            <p class="page__subtitle">Developer resources and programming interfaces.</p>
+
+            <div class="topic-card topic-card--content mt-4" style="margin-bottom: 0;">
+              <div class="topic-card__title">Overview</div>
+              <div class="topic-content">
+                <div class="topic-section">
+                  <p class="topic-text">Tools &amp; SDKs are what developers use to talk to AxisRobotics, teach robots new skills, and connect AI brains to real or simulated robots.</p>
+                  <p class="topic-text">Think of them as the toolbox for building robot intelligence.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">1. What Tools &amp; SDKs Mean</div>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Tools: software helpers that make work easier</li>
+                      <li>SDK (Software Development Kit): a bundle of tools, rules, and examples</li>
+                      <li>API: a doorway that lets programs talk to each other</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Together, they let developers build, test, and run robot intelligence.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">2. Core Tools in the AxisRobotics Ecosystem</div>
+                  <p class="topic-text">AxisRobotics tools focus on three main things:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Teaching robots</li>
+                      <li>Training AI models</li>
+                      <li>Running robots safely</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">A. Simulation Tools (Practice First)</div>
+                  <p class="topic-text">What they do:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Create virtual robots</li>
+                      <li>Test movements</li>
+                      <li>Practice tasks safely</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Why they matter:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>No real robot needed at first</li>
+                      <li>Faster testing</li>
+                      <li>No damage risk</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Typical features:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Robot physics</li>
+                      <li>Object interaction</li>
+                      <li>Replay of movements</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Simulation tools are the robot&rsquo;s training ground.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">B. Data Collection Tools</div>
+                  <p class="topic-text">What they do:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Record robot movements</li>
+                      <li>Capture sensor data</li>
+                      <li>Store success and failure cases</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Data can come from simulations, human teleoperation, and real robots.</p>
+                  <p class="topic-text">AxisRobotics emphasizes high quality data, human guided demonstrations, and shared datasets.</p>
+                  <p class="topic-text">Good data = smart robots.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">C. Teleoperation Tools (Human Control)</div>
+                  <p class="topic-text">What they do:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Allow humans to control robots remotely</li>
+                      <li>Let robots learn from human motion</li>
+                      <li>Capture real-time data</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Often browser based, low setup, and easy to use.</p>
+                  <p class="topic-text">Humans show robots how to move.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">D. Model Training Tools</div>
+                  <p class="topic-text">What they do:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Train AI models on collected data</li>
+                      <li>Improve robot decision making</li>
+                      <li>Update the robot brain</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">They handle learning cycles, performance evaluation, and continuous improvement.</p>
+                  <p class="topic-text">This is where learning becomes intelligence.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">E. Execution &amp; Control Tools</div>
+                  <p class="topic-text">What they do:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Connect AI models, controllers, and real robot hardware</li>
+                      <li>Ensure smooth movement</li>
+                      <li>Enforce safe speed and force</li>
+                      <li>Provide reliable execution</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Thinking turns into action here.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">3. APIs (How Everything Talks Together)</div>
+                  <p class="topic-text">An API is like a menu you order from, instead of entering the kitchen.</p>
+                  <p class="topic-text">APIs allow developers to upload data, start training, fetch models, and send commands to robots.</p>
+                  <p class="topic-text">Common API actions:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>submit_data</li>
+                      <li>train_model</li>
+                      <li>load_model</li>
+                      <li>execute_task</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">APIs connect tools without chaos.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">4. Libraries (Reusable Building Blocks)</div>
+                  <p class="topic-text">Libraries provide ready made code, common robot functions, and standard behavior modules.</p>
+                  <p class="topic-text">Examples:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Motion control helpers</li>
+                      <li>Sensor processing</li>
+                      <li>Task templates</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Developers reuse libraries, build faster, and make fewer mistakes.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">5. SDKs (Everything in One Box)</div>
+                  <p class="topic-text">An AxisRobotics SDK typically includes:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>APIs</li>
+                      <li>Libraries</li>
+                      <li>Examples</li>
+                      <li>Documentation</li>
+                      <li>Templates</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">With an SDK, developers can start quickly, follow best practices, and avoid confusion.</p>
+                  <p class="topic-text">SDK = full starter kit.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">6. Recommended Developer Workflow (Simple Steps)</div>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Choose a robot or simulation</li>
+                      <li>Collect data (human or automated)</li>
+                      <li>Upload data to the platform</li>
+                      <li>Train the AI model</li>
+                      <li>Test in simulation</li>
+                      <li>Deploy to real robot</li>
+                      <li>Collect feedback</li>
+                      <li>Improve and repeat</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">This loop keeps getting better over time.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">7. Who These Tools Are For</div>
+                  <p class="topic-text">AxisRobotics tools support robotics developers, AI researchers, students, startups, and hardware builders.</p>
+                  <p class="topic-text">The system is designed to be open and accessible.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">8. Why AxisRobotics Tools Are Special</div>
+                  <p class="topic-text">Most robotics stacks are closed, hard to use, and lock you into one robot.</p>
+                  <p class="topic-text">AxisRobotics tools:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Focus on shared learning</li>
+                      <li>Support many robot bodies</li>
+                      <li>Encourage community contributions</li>
+                      <li>Improve over time</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Tools grow smarter as the community grows.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">Simple Analogy (Easy to Remember)</div>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Pen and paper &rarr; Data tools</li>
+                      <li>School &rarr; Simulation</li>
+                      <li>Teachers &rarr; Humans</li>
+                      <li>Brain &rarr; AI models</li>
+                      <li>Muscles &rarr; Robot hardware</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">Key Note</div>
+                  <p class="topic-text">AxisRobotics tools and SDKs give developers everything they need to collect data, train AI models, and safely run intelligent robots in simulation and reality.</p>
+                </div>
+
+                <div class="topic-section">
+                  <img class="topic-image" src="../assets/images/t9.jpg" alt="Tools and SDKs" />
+                </div>
+              </div>
+            </div>
+
+            <div class="topic-nav">
+              <a href="topic-8.html">&larr; AxisRobotics: The Data Engine Powering Physical AI</a>
+              <a href="topic-10.html">Use Cases &rarr;</a>
+            </div>
+            <div class="section-divider mt-3"></div>
+          </div>
+        </div>
+
+        <footer class="footer mt-5">
+          <div class="footer__note">AxisRobotics Handbook</div>
+        </footer>
+      </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

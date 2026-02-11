@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Topic 4 - AxisRobotics Handbook</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+  </head>
+  <body class="topic-page">
+    <header class="topbar">
+      <div class="container-fluid px-4 d-flex align-items-center justify-content-between">
+        <a class="topic-topbar-link" href="../index.html">&larr; Back to Handbook</a>
+        <div class="handbook-name">AxisRobotics Handbook</div>
+      </div>
+    </header>
+
+    <main class="page">
+      <div class="page__bg" aria-hidden="true"></div>
+      <div class="page__overlay" aria-hidden="true"></div>
+
+      <div class="container page__content">
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-10 col-xl-8">
+            <div class="section-divider my-3"></div>
+            <h1 class="page__title">How AxisRobotics Works</h1>
+            <p class="page__subtitle">Architecture and system overview.</p>
+
+            <div class="topic-card topic-card--content mt-4" style="margin-bottom: 0;">
+              <div class="topic-card__title">Overview</div>
+              <div class="topic-content">
+                <div class="topic-section">
+                  <p class="topic-text">AxisRobotics has 5 main layers. Each layer does one simple job.</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Humans</li>
+                      <li>Simulations</li>
+                      <li>Data</li>
+                      <li>AI Models</li>
+                      <li>Real Robots</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">1. Humans (Where Intelligence Starts)</div>
+                  <p class="topic-text">Robots don&rsquo;t naturally know how to move or think. So AxisRobotics starts with humans.</p>
+                  <p class="topic-text">Humans:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Move robots in simulations</li>
+                      <li>Show robots how to do tasks</li>
+                      <li>Correct robot mistakes</li>
+                      <li>Play simple robot games (like the Axis playground)</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Every human action becomes learning material for robots.</p>
+                  <p class="topic-text">Think of it like: A child watching adults and copying them.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">2. Simulation Layer (Safe Practice World)</div>
+                  <p class="topic-text">Instead of training robots in the real world (which is expensive and risky), AxisRobotics uses simulations.</p>
+                  <p class="topic-text">What simulations do:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Create a fake robot world on a computer</li>
+                      <li>Robots practice moving, grabbing, walking, or rotating</li>
+                      <li>No damage if the robot fails</li>
+                      <li>Can repeat the same task thousands of times</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">For instance:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>A robot arm learning to pick an object</li>
+                      <li>A robot learning how not to fall</li>
+                      <li>A robot learning how much force to use</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Simulation = robot playground + training school.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">3. Data Layer (Turning Actions Into Knowledge)</div>
+                  <p class="topic-text">Every movement in simulation creates data.</p>
+                  <p class="topic-text">This data includes:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Joint angles</li>
+                      <li>Speed of movement</li>
+                      <li>Position</li>
+                      <li>Success or failure</li>
+                      <li>Human corrections</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">AxisRobotics does the following:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Collects all this data</li>
+                      <li>Cleans it</li>
+                      <li>Stores it</li>
+                      <li>Labels it</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">AxisRobotics records this data on the blockchain.</p>
+                  <p class="topic-text">That means:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Data cannot be changed</li>
+                      <li>Everyone knows who contributed it</li>
+                      <li>Contributors can be rewarded</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Data becomes a valuable asset.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">4. Model Training Layer (Robot Brain School)</div>
+                  <p class="topic-text">Now the data will be used to train AI models.</p>
+                  <p class="topic-text">What is a model? A model is the robot&rsquo;s brain.</p>
+                  <p class="topic-text">The model learns:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>If I see this, I should move like that</li>
+                      <li>If I fail, I should adjust</li>
+                      <li>This movement works better than that one</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">AxisRobotics trains:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>One model from many people&rsquo;s data</li>
+                      <li>A general model that works across robots</li>
+                      <li>Skills like grasping, moving, balancing</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Think of it like: Millions of humans teaching one shared robot brain.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">5. Execution Layer (Using the Intelligence)</div>
+                  <p class="topic-text">Once the model is trained, it can be used.</p>
+                  <p class="topic-text">The trained model can:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Run in simulation again (to improve)</li>
+                      <li>Be tested on real robots</li>
+                      <li>Control robot arms, wheels, or bodies</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">This layer connects the AI brain to real robot hardware: motors, sensors, and cameras. This is where thinking becomes action.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">Feedback Loop (Getting Better Every Day)</div>
+                  <p class="topic-text">AxisRobotics is not one-time training. It&rsquo;s a loop.</p>
+                  <p class="topic-text">Humans help &rarr; Simulation runs &rarr; Data is collected &rarr; Model is trained &rarr; Robot acts &rarr; Mistakes are seen &rarr; Humans help again.</p>
+                  <p class="topic-text">Each loop makes the robot smarter, more stable, and more general.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">Simple Analogy</div>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Simulations = school</li>
+                      <li>Humans = teachers</li>
+                      <li>Data = textbooks</li>
+                      <li>AI model = student brain</li>
+                      <li>Robots = graduates working in the world</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">AxisRobotics is basically a global school for robots, taught by humans, powered by AI, and shared with everyone.</p>
+                </div>
+
+                <div class="topic-section">
+                  <img class="topic-image" src="../assets/images/t4.jpg" alt="How AxisRobotics Works" />
+                </div>
+              </div>
+            </div>
+
+            <div class="topic-nav">
+              <a href="topic-3.html">&larr; Why AxisRobotics Exists</a>
+              <a href="topic-5.html">Simulation &amp; Training Pipeline &rarr;</a>
+            </div>
+            <div class="section-divider mt-3"></div>
+          </div>
+        </div>
+
+        <footer class="footer mt-5">
+          <div class="footer__note">AxisRobotics Handbook</div>
+        </footer>
+      </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

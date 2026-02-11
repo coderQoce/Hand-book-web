@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Topic 5 - AxisRobotics Handbook</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+  </head>
+  <body class="topic-page">
+    <header class="topbar">
+      <div class="container-fluid px-4 d-flex align-items-center justify-content-between">
+        <a class="topic-topbar-link" href="../index.html">&larr; Back to Handbook</a>
+        <div class="handbook-name">AxisRobotics Handbook</div>
+      </div>
+    </header>
+
+    <main class="page">
+      <div class="page__bg" aria-hidden="true"></div>
+      <div class="page__overlay" aria-hidden="true"></div>
+
+      <div class="container page__content">
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-10 col-xl-8">
+            <div class="section-divider my-3"></div>
+            <h1 class="page__title">Simulation &amp; Training Pipeline</h1>
+            <p class="page__subtitle">From simulated environments to real robots.</p>
+
+            <div class="topic-card topic-card--content mt-4" style="margin-bottom: 0;">
+              <div class="topic-card__title">Overview</div>
+              <div class="topic-content">
+                <div class="topic-section">
+                  <p class="topic-text">AxisRobotics first teaches robots in a safe computer world, then turns those lessons into a brain, and finally lets real robots use that brain.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">Simulation: The Robot Practice World</div>
+                  <p class="topic-text">Simulation means creating a fake or virtual version of something real, so you can test, learn, or practice without doing it in real life.</p>
+                  <p class="topic-text">Robotic simulation means training and testing robots in a virtual (computer) world before using real robots.</p>
+                  <p class="topic-text">In this world:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Robots exist as digital models</li>
+                      <li>Gravity works</li>
+                      <li>Objects have weight</li>
+                      <li>Robots can fail without breaking anything</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Think of simulation as a video game for robots.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">What robots do in simulation</div>
+                  <p class="topic-text">In simulation, robots:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Practice moving arms</li>
+                      <li>Practice grabbing objects</li>
+                      <li>Practice balancing or walking</li>
+                      <li>Try the same task thousands of times</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">If the robot fails:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Nothing breaks</li>
+                      <li>The task restarts</li>
+                      <li>Learning continues</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">This allows fast, cheap, and safe learning.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">How Simulation Creates Data</div>
+                  <p class="topic-text">Every time a robot moves in simulation, it creates data.</p>
+                  <p class="topic-text">This data includes:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Where the robot was</li>
+                      <li>How fast it moved</li>
+                      <li>Which joints rotated</li>
+                      <li>What it touched</li>
+                      <li>Whether it succeeded or failed</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Humans can also:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Demonstrate correct movements</li>
+                      <li>Fix robot mistakes</li>
+                      <li>Guide the robot step by step</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Every action becomes a lesson.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">Data Collection &amp; Cleaning</div>
+                  <p class="topic-text">All generated data is:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Collected automatically</li>
+                      <li>Cleaned (bad data removed)</li>
+                      <li>Labeled (success / failure)</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">AxisRobotics also:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Records who contributed the data</li>
+                      <li>Stores it securely</li>
+                      <li>Uses blockchain to prove ownership and trust</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Data becomes organized robot experience.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">Model Training: Building the Robot Brain</div>
+                  <p class="topic-text">Now the data is used to train an AI model.</p>
+                  <p class="topic-text">An AI model is the robot&rsquo;s brain. It learns patterns like:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>When I see this object, move like this</li>
+                      <li>If I fail, adjust my grip</li>
+                      <li>This movement works better than that one</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">The model:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Studies thousands of examples</li>
+                      <li>Learns from many humans</li>
+                      <li>Improves with each training round</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">This is learning by experience, just like humans.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">Testing the Brain in Simulation Again</div>
+                  <p class="topic-text">Before touching real robots, the trained model is:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Put back into simulation</li>
+                      <li>Tested again and again</li>
+                      <li>Checked for safety and stability</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">If the model:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Makes mistakes: retrain it</li>
+                      <li>Acts unstable: fix it</li>
+                      <li>Succeeds: move forward</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Simulation acts as a safety filter.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">Transferring Skills to Real Robots</div>
+                  <p class="topic-text">This is the most important step: how skills move from simulation to hardware.</p>
+                  <p class="topic-text">The learned skills are:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Converted into motor commands</li>
+                      <li>Adapted to real-world sensors</li>
+                      <li>Calibrated for real weight and friction</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">This process is often called: Sim-to-Real Transfer.</p>
+                  <p class="topic-text">To make it work:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Simulation includes randomness (noise)</li>
+                      <li>Robots train under many conditions</li>
+                      <li>Models learn to be flexible, not perfect</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">This helps robots survive the real world.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">Execution on Real Robots</div>
+                  <p class="topic-text">Now the robot uses the trained model to perform tasks in real time:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Move its joints</li>
+                      <li>Control motors</li>
+                      <li>React to sensors</li>
+                      <li>Perform tasks in real time</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Examples:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Picking objects</li>
+                      <li>Placing items accurately</li>
+                      <li>Adjusting grip strength</li>
+                      <li>Avoiding mistakes</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">The robot is no longer guessing. It&rsquo;s using learned intelligence.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">Feedback from the Real World</div>
+                  <p class="topic-text">Real robots are never perfect.</p>
+                  <p class="topic-text">So AxisRobotics:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Watches robot behavior</li>
+                      <li>Records errors and success</li>
+                      <li>Sends new data back to the system</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Humans can:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Correct wrong behavior</li>
+                      <li>Add new demonstrations</li>
+                      <li>Improve the model further</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Real-world experience improves the simulation next time.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">The Continuous Learning Loop</div>
+                  <p class="topic-text">Here is the full pipeline in one flow:</p>
+                  <p class="topic-text">Simulation &rarr; Data &rarr; Model Training &rarr; Simulation Testing &rarr; Real Robot &rarr; Feedback &rarr; Better Simulation &rarr; Smarter Model</p>
+                  <p class="topic-text">This loop never stops. Each cycle improves robot skills, makes robots more general, and makes intelligence transferable across machines.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">Simple Analogy (Very Easy)</div>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Simulation = practice at home</li>
+                      <li>Data = memories</li>
+                      <li>Model = brain</li>
+                      <li>Real robot = real life</li>
+                      <li>Feedback = learning from mistakes</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">AxisRobotics is a system that lets robots practice safely, learn deeply, and act confidently in the real world.</p>
+                </div>
+
+                <div class="topic-section">
+                  <img class="topic-image" src="../assets/images/t5.jpg" alt="Simulation and Training Pipeline" />
+                </div>
+              </div>
+            </div>
+
+            <div class="topic-nav">
+              <a href="topic-4.html">&larr; How AxisRobotics Works</a>
+              <a href="topic-6.html">Hardware &amp; Integration &rarr;</a>
+            </div>
+            <div class="section-divider mt-3"></div>
+          </div>
+        </div>
+
+        <footer class="footer mt-5">
+          <div class="footer__note">AxisRobotics Handbook</div>
+        </footer>
+      </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

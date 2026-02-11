@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Learning Stack - AxisRobotics Handbook</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+  </head>
+  <body class="topic-page">
+    <header class="topbar">
+      <div class="container-fluid px-4 d-flex align-items-center justify-content-between">
+        <a class="topic-topbar-link" href="../index.html">&larr; Back to Handbook</a>
+        <div class="handbook-name">AxisRobotics Handbook</div>
+      </div>
+    </header>
+
+    <main class="page">
+      <div class="page__bg" aria-hidden="true"></div>
+      <div class="page__overlay" aria-hidden="true"></div>
+
+      <div class="container page__content">
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-10 col-xl-8">
+            <div class="section-divider my-3"></div>
+            <h1 class="page__title">AI Learning Stack</h1>
+            <p class="page__subtitle">Model layers, data contribution, and training ecosystem.</p>
+
+            <div class="topic-card topic-card--content mt-4" style="margin-bottom: 0;">
+              <div class="topic-card__title">Overview</div>
+              <div class="topic-content">
+                <div class="topic-section">
+                  <p class="topic-text">The AI Learning Stack is how AxisRobotics collects learning from many people, improves it with technology, and turns it into a smart robot brain.</p>
+                  <p class="topic-text">Think of it as layers of learning, stacked on top of each other.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">What is an AI Learning Stack?</div>
+                  <p class="topic-text">A stack means layers that work together.</p>
+                  <p class="topic-text">In AxisRobotics, the AI Learning Stack answers three questions:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Where does learning come from? (Data contribution)</li>
+                      <li>How is learning improved? (Augmentation)</li>
+                      <li>How does learning become intelligence? (Model training)</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">The AI Learning Stack (Simple View)</div>
+                  <p class="topic-text">Humans &amp; Community &rarr; Data Platform &rarr; Augmentation Engine &rarr; Model Layers &rarr; Shared Robot Intelligence</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">1. Data Contribution Layer (Where Learning Comes From)</div>
+                  <p class="topic-text">This is the starting point of intelligence. AxisRobotics believes robots should learn from many humans, not one company.</p>
+                  <p class="topic-text">People contribute data by:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Controlling robots in simulation</li>
+                      <li>Teleoperating robots remotely</li>
+                      <li>Demonstrating tasks</li>
+                      <li>Correcting robot mistakes</li>
+                      <li>Playing robot training tasks</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Every contribution shows the robot how to move, what works, and what fails. Humans are the teachers.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">What kind of data is contributed?</div>
+                  <p class="topic-text">Examples:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Robot arm movements</li>
+                      <li>Joint positions</li>
+                      <li>Object positions</li>
+                      <li>Success or failure signals</li>
+                      <li>Timing and force</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">This data represents real experience, not theory.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">2. Data Platform (Where Learning Is Stored &amp; Organized)</div>
+                  <p class="topic-text">The Data Platform is like a library for robot experience. It collects all contributed data, organizes it, labels it, stores it safely, and tracks who contributed what.</p>
+                  <p class="topic-text">AxisRobotics uses blockchain here to:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Prove data ownership</li>
+                      <li>Prevent cheating</li>
+                      <li>Reward contributors fairly</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Data becomes a trusted asset, not just files.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">Why this matters</div>
+                  <p class="topic-text">Without a strong data platform:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Data gets messy</li>
+                      <li>Learning becomes unreliable</li>
+                      <li>Contributors get ignored</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">AxisRobotics fixes this by making data verifiable, reusable, and valuable.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">3. Augmentation Engine (Making Data Better)</div>
+                  <p class="topic-text">Augmentation means improving data without asking humans to do more work.</p>
+                  <p class="topic-text">The Augmentation Engine:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Takes existing data</li>
+                      <li>Creates variations</li>
+                      <li>Makes learning richer</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Example:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>One robot movement becomes 100 slightly different movements</li>
+                      <li>Same task in different lighting</li>
+                      <li>Same action with different object sizes</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">More experience from less effort.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">Why augmentation is important</div>
+                  <p class="topic-text">Real robots face different environments, noise, and unexpected situations.</p>
+                  <p class="topic-text">Augmentation helps models learn:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Flexibility</li>
+                      <li>Robustness</li>
+                      <li>Adaptability</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">It teaches robots: Don&rsquo;t memorize &mdash; understand.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">4. Model Layers (How the Robot Brain Is Built)</div>
+                  <p class="topic-text">Model layers are levels of understanding inside the AI brain. Each layer learns something different.</p>
+                  <p class="topic-text">Lower layers learn:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Basic movement</li>
+                      <li>Motor control</li>
+                      <li>Balance</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Middle layers learn:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Skills (grasping, moving)</li>
+                      <li>Object interaction</li>
+                      <li>Timing</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Higher layers learn:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Decision making</li>
+                      <li>Task planning</li>
+                      <li>Choosing the right skill</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Together, they form a general robot brain.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">5. Training Ecosystem (How Everything Learns Together)</div>
+                  <p class="topic-text">The training ecosystem is the full learning environment, not just one model.</p>
+                  <p class="topic-text">It includes:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Data contributors</li>
+                      <li>Simulation systems</li>
+                      <li>Training computers (GPUs)</li>
+                      <li>Model evaluators</li>
+                      <li>Feedback systems</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">Training happens continuously in cycles with community input. Learning never stops.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">6. Community Contributions (Why AxisRobotics Is Different)</div>
+                  <p class="topic-text">Most AI systems train in secret, use private data, and centralize intelligence.</p>
+                  <p class="topic-text">AxisRobotics opens contribution to everyone, rewards useful data, and builds shared intelligence.</p>
+                  <p class="topic-text">Community members improve robot skills, shape model behavior, and help discover better training methods.</p>
+                  <p class="topic-text">The community is part of the brain.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">7. The Full Learning Loop (Very Important)</div>
+                  <p class="topic-text">Community contributes data &rarr; Data platform stores and verifies &rarr; Augmentation multiplies experience &rarr; Models learn patterns &rarr; Robots perform better &rarr; New data is generated &rarr; Community improves it again.</p>
+                  <p class="topic-text">Each loop makes robots smarter, more general, and more reliable.</p>
+                </div>
+
+                <div class="topic-section">
+                  <div class="topic-section__title">Simple Analogy (Easy to Remember)</div>
+                  <p class="topic-text">Think of a school:</p>
+                  <div class="arrow-box">
+                    <ul class="arrow-list">
+                      <li>Students = AI models</li>
+                      <li>Teachers = Humans</li>
+                      <li>Textbooks = Data</li>
+                      <li>Practice = Simulation</li>
+                      <li>Exams = Real-world tests</li>
+                      <li>Graduation = Real robot skills</li>
+                    </ul>
+                  </div>
+                  <p class="topic-text">AxisRobotics is a global school where humans teach robots together.</p>
+                </div>
+
+                <div class="topic-section">
+                  <img class="topic-image" src="../assets/images/t8.jpg" alt="AI Learning Stack" />
+                </div>
+              </div>
+            </div>
+
+            <div class="topic-nav">
+              <a href="topic-7.html">&larr; The Data Engine Powering Physical AI</a>
+              <a href="topic-9.html">Tools &amp; SDKs &rarr;</a>
+            </div>
+            <div class="section-divider mt-3"></div>
+          </div>
+        </div>
+
+        <footer class="footer mt-5">
+          <div class="footer__note">AxisRobotics Handbook</div>
+        </footer>
+      </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
