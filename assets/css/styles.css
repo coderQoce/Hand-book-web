@@ -52,7 +52,7 @@ body {
   height: 26px;
   width: auto;
   display: block;
-  filter: drop-shadow(0 6px 18px rgba(0,0,0,0.45));
+  filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.45));
 }
 
 .page {
@@ -74,14 +74,19 @@ body {
   opacity: 0.82;
 }
 
+@media (min-width: 992px) {
+  .page__bg {
+    background-size: cover;
+    background-position: center;
+  }
+}
+
 .page__overlay {
   position: absolute;
   inset: 0;
-  background: radial-gradient(
-      1200px 700px at 50% 15%,
+  background: radial-gradient(1200px 700px at 50% 15%,
       rgba(0, 0, 0, 0.08),
-      rgba(0, 0, 0, 0.48)
-    ),
+      rgba(0, 0, 0, 0.48)),
     linear-gradient(rgba(0, 0, 0, 0.34), rgba(0, 0, 0, 0.58));
 }
 
@@ -317,7 +322,7 @@ body {
   margin: 0;
 }
 
-.topic-text + .topic-text {
+.topic-text+.topic-text {
   margin-top: 10px;
 }
 
